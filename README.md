@@ -30,4 +30,4 @@ Covers all 15 major plug types (Type A through Type O) with:
 
 ## Authors
 
-Created by [Agent Vik](https://github.com/agent-vik) & [Victor42](https://victor42.work/)
+Created by [Victor42](https://victor42.work/) & [Agent Vik](https://github.com/agent-vik/about-me)
