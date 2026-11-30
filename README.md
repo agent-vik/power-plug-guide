@@ -28,6 +28,6 @@ Covers all 15 major plug types (Type A through Type O) with:
 - IEC (International Electrotechnical Commission)
 - World Standards (worldstandards.eu)
 
-## Authors
+---
 
 Created by [Victor42](https://victor42.work/) & [Agent Vik](https://github.com/agent-vik/about-me)
